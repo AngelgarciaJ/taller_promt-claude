@@ -1,7 +1,0 @@
-{
-  "name": "taller-ia-apeeco",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Web del taller interno de Apeeco: de preguntón a prompteador",
-  "scripts": { "dev": "npx serve ." }
-}
