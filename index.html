@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude en modo profesional · Taller Apeeco</title>
+<meta name="description" content="Taller interno de Apeeco: de preguntón a prompteador con Claude.">
+<meta name="theme-color" content="#B4532A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<header><b>🤖 Claude en modo profesional</b><select id="nav" aria-label="Ir a sección"></select><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Siguiente">›</button><button id="ct">1/11</button><button id="md">Lectura</button><button id="th" aria-label="Tema">◐</button></header>
+<div id="pb"></div>
+<main>
+
+<section class="s" id="inicio" data-t="Inicio y encuesta">
+<div class="hero"><small>TALLER INTERNO · APEECO</small><h1>Claude en modo profesional</h1><h2 style="color:#F2C078;margin:.2em 0">De preguntón a prompteador</h2><p>Aprende a usar la inteligencia artificial con criterio, en tu trabajo.</p><p>Ponente: Angel García J.</p></div>
+<div class="g"><div class="c"><h3>Empecemos: encuesta de inicio</h3><p>Respóndela solo, sin buscar: queremos saber desde dónde partimos.</p><p><a class="b" id="sl" target="_blank" rel="noopener">Abrir encuesta</a></p></div><div class="c qr"><div id="qr"></div></div></div>
+</section>
+
+<section class="s" id="ruta" data-t="Ruta del taller"><h2>Ruta del taller</h2><p class="m">Práctica primero, teoría en dosis cortas. Toca una etapa para ir a ella.</p><div class="rail" id="rail"></div></section>
+
+<section class="s" id="ia" data-t="Tendencias y datos de la IA"><h2>Tendencias y datos de la IA</h2>
+<p class="m">La IA generativa dejó de ser novedad: ya es parte del trabajo de muchas organizaciones. Toca cada generación.</p>
+<div class="g">
+<button class="c f"><h3>Basada en reglas</h3><p>Sigue instrucciones fijas: cajero automático, corrector básico.</p></button>
+<button class="c f"><h3>Machine learning</h3><p>Aprende patrones de datos: recomendaciones de TikTok y Netflix, Face ID, Google Maps.</p></button>
+<button class="c f"><h3>IA generativa</h3><p>Crea contenido nuevo (texto, imágenes, audio, código): Claude, ChatGPT, Gemini. Es la de hoy.</p></button></div>
+<h3 style="margin-top:22px">La IA generativa en cifras</h3>
+<div class="g3" id="kpis"></div>
+<div class="g"><div class="c"><h3>Adopción de IA generativa (%)</h3><div id="ch-adopt"></div></div>
+<div class="c"><h3>¿Para qué la usan los universitarios? (%)</h3><div id="ch-uses"></div></div></div>
+<small>Fuente: AI Index 2026 (Stanford HAI), según resúmenes de prensa. Organizaciones 2024 ≈ 78 % (88 % menos los 10 puntos de crecimiento reportados). Las cifras de universitarios son de EE. UU. y los usos no suman 100 % (respuesta múltiple).</small>
+<div class="g"><div class="c"><h3>Hacia dónde va</h3><p>Multimodalidad nativa, agentes que ejecutan tareas, razonamiento paso a paso y modelos de código abierto. Lo que importa en 2026 es integrar la IA en flujos de trabajo concretos, no usarla de forma genérica.</p></div>
+<div class="c"><h3>Qué significa para nosotros</h3><p>Si casi 9 de cada 10 organizaciones ya la usan, la pregunta deja de ser «¿la uso?» y pasa a ser «¿la uso bien?»: con criterio, verificando y declarando el uso.</p></div></div></section>
+
+<section class="s" id="herramienta" data-t="Mapa de herramientas"><h2>Mapa de herramientas de IA</h2>
+<p class="m">Seis categorías, una para cada necesidad. Elige una y toca la herramienta para abrirla.</p>
+<div id="tabs" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><div id="tools" class="g"></div>
+<div class="c"><h3>Flujos combinados</h3><p><b>Investigar:</b> Perplexity para fuentes, NotebookLM para sintetizar y Claude para redactar.<br><b>Programar:</b> ChatGPT o Claude con Cursor, y Lovable para prototipos.<br><b>Crear contenido:</b> Midjourney o Ideogram para imágenes y Canva AI o Gamma para el diseño.</p></div>
+<div class="c"><h3>Método de 5 pasos para elegir</h3><p>1 Tarea real → 2 Prompt completo → 3 Pruébalo en 2 o 3 herramientas el mismo día → 4 Evalúa con 3 criterios definidos <b>antes</b> de leer → 5 Escoge. Antes de subir datos de la empresa a cualquier herramienta, pasa por el semáforo.</p></div></section>
+
+<section class="s" id="criterio" data-t="Criterio y semáforo"><h2>Criterio antes que prompt</h2>
+<div class="c"><h3>¿Qué es el semáforo?</h3><p>Un filtro de 3 colores para decidir en segundos si le delegas una tarea a la IA con confianza, la delegas revisando, o la haces tú. Lo que separa los colores no es qué tan difícil es la tarea, sino <b>qué te cuesta el error</b>.</p></div>
+<div class="g3"><div class="c gr"><h3>🟢 Verde</h3><p>No pasa nada grave y lo corriges al toque. Úsala sin culpa.</p></div><div class="c am"><h3>🟡 Amarillo</h3><p>La revisión no es opcional: la IA hace el trabajo pesado, tú el control de calidad.</p></div><div class="c rd"><h3>🔴 Rojo</h3><p>Lo haces tú, o usas la IA solo como punto de partida y verificas en una fuente de verdad.</p></div></div>
+<div class="c"><h3>¿Por qué importa?</h3><p><b>Evita los dos extremos:</b> no usar la IA por miedo, o confiar a ciegas. <b>El amarillo es donde la mayoría se equivoca:</b> el resultado se ve terminado y se baja la guardia. <b>Protege lo importante:</b> datos de clientes, decisiones legales o financieras y la reputación de la empresa.</p></div>
+<div class="c"><h3>1 · Semáforo: ¿se lo delego a la IA?</h3><p class="m">Pregunta clave: si la IA se equivoca aquí, ¿qué me pasa?</p><div id="q1"></div></div>
+<div class="g"><div class="c"><h3>2 · Descompón el problema</h3><p><b>Listar</b> → <b>Agrupar</b> → <b>Conectar</b> (¿qué empuja a qué?) → <b>Priorizar</b> una sola cosa. «Desordenar no es descomponer.»</p></div>
+<div class="c"><h3>3 · Síntomas vs. causas</h3><p class="m">«Los reportes salen tarde.»</p><ol id="why"><li>No tengo los datos a tiempo.</li><li style="display:none">Dependo de tres áreas.</li><li style="display:none">No hay fecha de corte acordada.</li><li style="display:none">Nadie es responsable del consolidado.</li><li style="display:none"><b>Causa de fondo:</b> no existe un proceso con dueño.</li></ol><button class="b2" id="wb">Bajar un porqué</button>
+<p class="m">Si repites lo anterior con otras palabras, no bajaste. Después mira 3 ventanas: usuario, proceso, organización.</p></div></div></section>
+
+<section class="s" id="prompt" data-t="Prompt engineering"><h2>Prompt engineering</h2>
+<div class="c"><h3>Laboratorio: arma tu prompt de 5 piezas</h3><div id="pb5"></div><pre id="pv5"></pre><button class="b" id="pc">Copiar prompt</button></div>
+<div class="g" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<details><summary>Estructura: lo que casi siempre falta es el contexto</summary><p>Rol, Contexto, Tarea, Formato y Límites. Una instrucción ambigua obliga al modelo a suponer, y de ahí salen respuestas planas o inventadas.<br><b>Mal:</b> «Escribe un comunicado.»<br><b>Bien:</b> «Soy analista de Talento Humano. Debo anunciar un taller interno. Redacta un comunicado de 100 palabras, tono cercano, sin inventar fechas.»</p></details>
+<details><summary>Embeddings: cómo «lee» un LLM</summary><p>No lee palabras sino coordenadas: palabras cercanas tienen significado parecido (rey − hombre + mujer ≈ reina). Usa palabras precisas; los sinónimos no son intercambiables.<br><b>Explóralo:</b> <a href="https://projector.tensorflow.org/" target="_blank" rel="noopener noreferrer">Embedding Projector ↗</a>. Busca «queen» y verás vecinos como Elizabeth, Anne, Mary o Princess.</p></details>
+<details><summary>Zero-shot vs. few-shot</summary><p>Zero-shot: sin ejemplos, para tareas claras. Few-shot: de 3 a 7 ejemplos variados (positivos y negativos) cuando el criterio es subjetivo o el formato importa.<br><b>Zero-shot:</b> «Traduce "queso" al francés.»<br><b>Few-shot:</b> «Clasifica el reclamo como urgente o normal. "Sistema caído desde ayer" → urgente. "Cambiar el color del logo" → normal. Ahora: "No puedo facturar" →»</p></details>
+<details><summary>Ventana de contexto y tokens</summary><p>Toda la conversación es el prompt y crece en cada turno. Sube solo lo necesario, repite lo importante al final y abre un chat limpio cuando se sature.<br><b>Ejemplo:</b> pides un reporte de 5 departamentos y recibes 3. Cierra tu prompt con: «Recuerda: incluye los 5 departamentos.»</p></details>
+<details><summary>Grounding: ancla a la IA a tus fuentes</summary><p>Dale tus documentos y exige que solo use esos, con permiso para decir que no sabe.<br><b>Ejemplo:</b> «Responde solo con los documentos adjuntos. Si no encuentras el dato, di "no tengo esa información" y no inventes.»</p></details>
+<details><summary>Chain of thought y self-consistency</summary><p>Pide «piensa paso a paso», o tres métodos distintos para el mismo problema. Si uno difiere, hay señal de error. Ej.: 3 camisas de $25 con 20 % → $60.<br><b>Ejemplo:</b> «Resuelve esto con tres métodos distintos y compara los resultados antes de responder.»</p></details>
+<details><summary>Prompt chaining</summary><p>En vez de un prompt gigante, una línea de ensamblaje: cada paso es un prompt (chat nuevo) cuyo resultado alimenta al siguiente. Mejoras un eslabón sin romper los demás.<br><b>Ejemplo con un informe largo:</b> 1) «Extrae 5 puntos clave con citas» → 2) «Clasifícalos en avances, riesgos y recomendaciones» → 3) «Resume en 100 palabras para gerencia.»</p></details>
+<details><summary>Prompts para imágenes</summary><p>Protagonista con detalle + estilo visual + composición (ángulo, luz). Evita contradicciones como «foto realista estilo caricatura».<br><b>Ejemplo:</b> «Cuatro profesionales diversos colaborando en una mesa redonda con laptops y documentos, estilo fotografía corporativa moderna, ángulo de 45°, luz natural de oficina.»</p></details></div></section>
+
+<section class="s" id="agentes" data-t="Agentes y playgrounds"><h2>Agentes y playgrounds</h2>
+<div class="g"><div class="c"><h3>Agente de chat</h3><p>Un chat configurable (un GPT personalizado, un proyecto en Claude o un agente de Copilot). Tiene <b>instrucciones</b> (el prompt base), <b>knowledge</b> (archivos de consulta) y <b>herramientas</b>. Responde; tú ejecutas.</p></div>
+<div class="c"><h3>Agente real</h3><p>Ejecuta acciones por sí solo para cumplir un objetivo. Ej.: al terminar una reunión en Teams toma la transcripción, la resume y la envía por correo a los asistentes.</p></div></div>
+<div class="c"><h3>Playground: tu laboratorio de prompts</h3><p><b>¿Qué es?</b> Un espacio para hablar con el modelo con los controles a la vista: instrucciones del sistema, parámetros, conteo de tokens y comparación de respuestas.<br><b>¿Por qué lo usaremos?</b> Para <b>probar y afinar</b> un prompt con control antes de llevarlo al chat diario o automatizarlo: cambias una pieza, repites y comparas.<br><b>¿Para qué sirve cada uno?</b></p>
+<div class="g"><a class="c lk" href="https://aistudio.google.com/prompts/new_chat" target="_blank" rel="noopener noreferrer"><h3>Google AI Studio ↗</h3><p class="m">Prueba prompts con Gemini, compara modelos, guarda experimentos, mira los tokens y ajusta el presupuesto de razonamiento.</p></a>
+<a class="c lk" href="https://platform.claude.com/workspaces/default/messages/playground" target="_blank" rel="noopener noreferrer"><h3>Playground de Claude ↗</h3><p class="m">Prueba prompts con Claude, define instrucciones del sistema y usa el generador de prompts: describes la tarea y te arma el prompt.</p></a></div>
+<small>Ambos piden iniciar sesión. El playground de OpenAI, además, cobra por tokens consumidos aparte de la suscripción.</small></div>
+<div class="c"><h3>Los 4 ajustes que siempre hay que ubicar</h3><div class="g3"><div><b>Temperatura</b><p class="m">Baja: respuestas precisas y repetibles. Alta: más creativas y variadas.</p></div><div><b>Top P</b><p class="m">Limita qué tan amplio es el abanico de palabras candidatas.</p></div><div><b>Herramientas</b><p class="m">Capacidades extra: buscar en la web, ejecutar código, leer archivos.</p></div><div><b>Esfuerzo de razonamiento</b><p class="m">Cuánto «piensa» antes de responder: más esfuerzo, más lento y costoso.</p></div></div></div>
+<div class="c"><h3>¿Chat o agente?</h3><p class="m">Pregunta: ¿ejecuta acciones por sí solo?</p><div id="q2"></div></div></section>
+
+<section class="s" id="calidad" data-t="Calidad y confianza"><h2>Calidad y confianza</h2>
+<div class="g"><div class="c"><h3>Regla de las 10 pruebas</h3><p class="m">Prueba el prompt con 10 contenidos distintos. Marca los que salieron bien.</p><div id="ck"></div><p id="cr"><b>0/10</b></p></div>
+<div class="c"><h3>4 criterios</h3><p><span class="tag">Consistencia</span><span class="tag">Precisión</span><span class="tag">Relevancia</span><span class="tag">Claridad</span></p>
+<h3 style="margin-top:14px">Verifica antes de confiar</h3><p>1 ¿De dónde sale? Pide la fuente y comprueba que exista.<br>2 ¿Lo confirmo con otra fuente confiable?<br>3 ¿Tiene sentido? Si suena demasiado perfecto, desconfía.</p><p class="m">Si dos modelos difieren: reformula, pide la cita exacta y cruza. Reevalúa cada semana: los modelos cambian sin avisar.</p></div></div></section>
+
+<section class="s" id="etica" data-t="Ética y política personal"><h2>Ética y política personal</h2>
+<p class="m">La IA hace lo que le pidas, sin freno moral propio: ese freno eres tú. Caso: un consultor entrega un informe hecho en buena parte con IA, sin decirlo.</p>
+<div class="c w"><table><tr><th>Afectado</th><th>De inmediato</th><th>Después</th></tr>
+<tr><td>El cliente</td><td>Recibe el informe completo y a tiempo</td><td>Si descubre el origen, quizá habría decidido distinto</td></tr>
+<tr><td>El consultor</td><td>Ahorra horas</td><td>Si sale a la luz, pierde su reputación</td></tr>
+<tr><td>Otros clientes</td><td>No se enteran</td><td>Dudan de todo lo entregado antes</td></tr>
+<tr><td>El oficio</td><td>Nada visible</td><td>Cada caso suma desconfianza</td></tr></table></div>
+<div class="c"><h3>Mi mini política de IA</h3><div id="pol"></div><button class="b" id="pcp">Copiar política</button></div></section>
+
+<section class="s" id="practica" data-t="Práctica"><h2>Práctica por área</h2><p class="m">Ejemplos editables: cámbialos por las áreas y puestos reales de Apeeco. Los datos entre paréntesis los pones tú.</p><div class="rail" id="ar"></div><div id="pr"></div></section>
+
+<section class="s" id="cierre" data-t="Cierre y contacto"><h2>Cierre</h2>
+<div class="c" style="text-align:center;padding:36px 16px"><p class="m" style="letter-spacing:.12em;text-transform:uppercase;font-size:.85rem">Conectemos</p><h2>Sigue mis redes y proyectos</h2><p class="m">Todos mis enlaces están en un solo lugar.</p><a class="b" href="https://beacons.ai/angelgarciaj" target="_blank" rel="noopener noreferrer">beacons.ai/angelgarciaj</a></div>
+<div class="c" style="text-align:center"><h3>Recursos del taller</h3><p class="m">Se comparten en una carpeta de Drive.</p><a class="b" href="https://drive.google.com/drive/folders/1n34g35dXuXNElGf-fXO8C3lAXqpmQtYX?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir carpeta de recursos</a></div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body></html>
